@@ -6,7 +6,7 @@ SaneApps builds native utilities that keep user data local by default, avoid sub
 
 ## Start Here
 
-- [SaneBar](https://github.com/sane-apps/SaneBar) — privacy-first macOS menu bar manager.
+- [SaneBar](https://github.com/sane-apps/SaneBar) — hides YouTube Shorts, Reels and endless feeds in Safari on Mac, iPhone, and iPad.
 - [SaneClip](https://github.com/sane-apps/SaneClip) — local-first clipboard manager for macOS, iPhone, and iPad.
 - [SaneSales](https://github.com/sane-apps/SaneSales) — on-device sales dashboard for indie sellers.
 - [SaneHosts](https://github.com/sane-apps/SaneHosts) — profile-based hosts file manager for macOS.
