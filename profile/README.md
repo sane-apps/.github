@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://sanecite.com"><img src="https://saneapps.com/icons/sanecite-icon.png" width="64" height="64" alt="SaneCite"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://saneapps.com"><img src="https://saneapps.com/apple-touch-icon.png" width="72" height="72" alt="SaneApps"></a>
+  <a href="https://saneapps.com"><img src="https://saneapps.com/apple-touch-icon.png" width="64" height="64" alt="SaneApps"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://viapatrum.org"><img src="https://viapatrum.org/apple-touch-icon.png" width="64" height="64" alt="Via Patrum"></a>
+  <a href="https://viapatrum.org"><img src="https://viapatrum.org/assets/favicon.svg" width="64" height="64" alt="Via Patrum"></a>
 </p>
 
 <h1 align="center">SaneApps</h1>
@@ -13,12 +13,13 @@
 </p>
 
 <p align="center">
-  <a href="https://saneapps.com"><strong>Browse apps</strong></a> &nbsp; · &nbsp;
-  <a href="https://sanecite.com/checker"><strong>Check a paper</strong></a> &nbsp; · &nbsp;
-  <a href="https://viapatrum.org/works/"><strong>Read the Church Fathers</strong></a>
+  <a href="https://sanecite.com/checker"><strong>Check a paper</strong></a> ·
+  <a href="https://saneapps.com"><strong>Apps</strong></a> ·
+  <a href="https://viapatrum.org/works/"><strong>Library</strong></a> ·
+  <a href="https://github.com/sponsors/MrSaneApps"><strong>Give</strong></a>
 </p>
 
-## SaneApps
+## Find an app
 
 Small tools for everyday problems on Mac, iPhone and iPad. Each repository includes its source and license.
 
