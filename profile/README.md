@@ -1,31 +1,52 @@
-# SaneApps
+<p align="center">
+  <a href="https://sanecite.com"><img src="https://saneapps.com/icons/sanecite-icon.png" width="64" height="64" alt="SaneCite"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://saneapps.com"><img src="https://saneapps.com/apple-touch-icon.png" width="72" height="72" alt="SaneApps"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://viapatrum.org"><img src="https://viapatrum.org/apple-touch-icon.png" width="64" height="64" alt="Via Patrum"></a>
+</p>
 
-Privacy-first Mac apps and developer tools with transparent code.
+<h1 align="center">SaneApps</h1>
 
-SaneApps builds native utilities that keep user data local by default, avoid subscriptions, and make the implementation visible enough to audit. Most product repos use PolyForm Shield: personal use and experimentation are allowed, while commercial use has restrictions. Repos with OSI licenses say so explicitly.
+<p align="center">
+  Private apps for Apple devices, a free research checker and a library of early Christian writing.
+</p>
 
-## Start Here
+<p align="center">
+  <a href="https://saneapps.com"><strong>Browse apps</strong></a> &nbsp; · &nbsp;
+  <a href="https://sanecite.com/checker"><strong>Check a paper</strong></a> &nbsp; · &nbsp;
+  <a href="https://viapatrum.org/works/"><strong>Read the Church Fathers</strong></a>
+</p>
 
-- [SaneBar](https://github.com/sane-apps/SaneBar) — hides YouTube Shorts, Reels and endless feeds in Safari on Mac, iPhone, and iPad.
-- [SaneClip](https://github.com/sane-apps/SaneClip) — local-first clipboard manager for macOS, iPhone, and iPad.
-- [SaneSales](https://github.com/sane-apps/SaneSales) — on-device sales dashboard for indie sellers.
-- [SaneHosts](https://github.com/sane-apps/SaneHosts) — profile-based hosts file manager for macOS.
-- [SaneClick](https://github.com/sane-apps/SaneClick) — Finder context menu automation for macOS.
-- [SaneProcess](https://github.com/sane-apps/SaneProcess) — open workflow guardrails for AI-assisted development.
-- [SaneUI](https://github.com/sane-apps/SaneUI) — shared SwiftUI components for SaneApps products.
+## SaneApps
 
-## Principles
+Small tools for everyday problems on Mac, iPhone and iPad. Each repository includes its source and license.
 
-- No personal customer data collection from product usage.
-- On-device by default.
-- Clear privacy policies and security reporting paths.
-- Native Mac/iOS apps over web-wrapper bloat.
-- Transparent process, repeatable release checks, and public issue tracking where practical.
+| If you want to… | Try | Code |
+| --- | --- | --- |
+| Hide Shorts, Reels and endless feeds in Safari | [SaneBar](https://sanebar.com) | [Source](https://github.com/sane-apps/SaneBar) |
+| Find something you copied yesterday | [SaneClip](https://saneclip.com) | [Source](https://github.com/sane-apps/SaneClip) |
+| Scan a document on your iPhone or iPad | [SaneScan](https://sanescan.saneapps.com) | [Source](https://github.com/sane-apps/SaneScan) |
+| Run your own scripts from Finder | [SaneClick](https://saneclick.com) | [Source](https://github.com/sane-apps/SaneClick) |
+| Block trackers with hosts profiles on Mac | [SaneHosts](https://sanehosts.com) | [Source](https://github.com/sane-apps/SaneHosts) |
+| Track sales across stores in one place | [SaneSales](https://sanesales.com) | [Source](https://github.com/sane-apps/SaneSales) |
 
-## Support
+Developers can also explore [SaneUI](https://github.com/sane-apps/SaneUI), the SwiftUI components shared across the apps.
 
-Gifts go to SaneApps LLC and fund SaneCite, Via Patrum and SaneApps development. If you want yours to go to one of them, email hi@saneapps.com and say which.
+## SaneCite
 
-[Give on GitHub Sponsors](https://github.com/sponsors/MrSaneApps)
+**Was a paper already retracted when someone cited it?** Paste a DOI or a reference list into the free checker to see which sources were retracted and when.
 
-Website: https://saneapps.com
+[Check a paper](https://sanecite.com/checker) · [Explore the findings](https://sanecite.com/findings) · [Get the code and data](https://github.com/MrSaneApps/sanecite-retraction-census)
+
+## Via Patrum
+
+**Read the Church Fathers in modern English.** Compare a passage with the Greek or Latin, listen as you read, or download a book for free.
+
+[Browse the library](https://viapatrum.org/works/) · [Listen](https://viapatrum.org/listen/) · [Download books](https://viapatrum.org/downloads/) · [Explore the translations](https://github.com/sane-apps/viapatrum-translations)
+
+## Support the work
+
+[**Give once or monthly on GitHub Sponsors**](https://github.com/sponsors/MrSaneApps)
+
+Gifts go to **SaneApps LLC** and fund SaneCite research, Via Patrum translations and audio, and SaneApps development. To support one project in particular, [email its name to hi@saneapps.com](mailto:hi@saneapps.com?subject=Project%20preference) after you give.
