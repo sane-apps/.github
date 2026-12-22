@@ -22,4 +22,10 @@ SaneApps builds native utilities that keep user data local by default, avoid sub
 - Native Mac/iOS apps over web-wrapper bloat.
 - Transparent process, repeatable release checks, and public issue tracking where practical.
 
+## Support
+
+Gifts go to SaneApps LLC and fund SaneCite, Via Patrum and SaneApps development. If you want yours to go to one of them, email hi@saneapps.com and say which.
+
+[Give on GitHub Sponsors](https://github.com/sponsors/MrSaneApps)
+
 Website: https://saneapps.com
